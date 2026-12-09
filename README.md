@@ -1,6 +1,7 @@
 # Experimental-verification-of-frequency-response-of-Analog-fiber-optic-link
 # Experiment: Fiber Analog Link (660nm & 950nm) and Frequency Response of Phototransistor Detector
-
+KEERTHIVASAN A
+212223060124
 ## Aim
 To study a 660nm & 950nm Fiber Analog Link and to analyze the frequency response of the phototransistor detector. The experiment investigates the relationship between the input signal and the received signal.
 
@@ -63,14 +64,18 @@ Fiber optic links can transmit both digital and analog signals. A fiber optic li
 ## Tabulation
 
 | Frequency (Hz) | Input Amplitude (Vi) | Output Amplitude (Vo) | Gain (Vo/Vi) | Gain (dB) |
-|----------------|-----------------------|------------------------|--------------|-----------|
-|                |                       |                        |              |           |
+
+<img width="692" height="623" alt="image" src="https://github.com/user-attachments/assets/5dd6be7c-6060-4f05-8ac5-eec6188c5517" />
+
 
 ---
 
 ## Model Graph
 - Plot **Gain (dB)** vs. **Frequency (Hz)**.  
 - Identify the **3 dB down point** to determine bandwidth.  
+
+
+<img width="692" height="530" alt="image" src="https://github.com/user-attachments/assets/33b5249f-10c6-4946-9134-7bb469416d6f" />
 
 ---
 
