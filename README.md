@@ -65,7 +65,8 @@ Fiber optic links can transmit both digital and analog signals. A fiber optic li
 
 | Frequency (Hz) | Input Amplitude (Vi) | Output Amplitude (Vo) | Gain (Vo/Vi) | Gain (dB) |
 
-<img width="692" height="623" alt="image" src="https://github.com/user-attachments/assets/5dd6be7c-6060-4f05-8ac5-eec6188c5517" />
+<img width="1080" height="1270" alt="image" src="https://github.com/user-attachments/assets/54d03bf3-1a2e-45e6-a49a-413842042626" />
+
 
 
 ---
@@ -75,7 +76,9 @@ Fiber optic links can transmit both digital and analog signals. A fiber optic li
 - Identify the **3 dB down point** to determine bandwidth.  
 
 
-<img width="692" height="530" alt="image" src="https://github.com/user-attachments/assets/33b5249f-10c6-4946-9134-7bb469416d6f" />
+<img width="1280" height="956" alt="image" src="https://github.com/user-attachments/assets/95520ee8-d271-4b23-8a3c-05f3e82c1580" />
+
+
 
 ---
 
